@@ -8,7 +8,7 @@ project:
 sources:
   - title: "Erdős problem 338"
     id: "https://www.erdosproblems.com/338"
-    relationship: "background"
+    relationship: "independently-proves"
     type: "other"
   - title: "Formal Conjectures #338, equality variant"
     id: "https://github.com/google-deepmind/formal-conjectures/blob/5f2098d5aa4410777edbbc2d49b5b8671eec7835/FormalConjectures/ErdosProblems/338.lean"

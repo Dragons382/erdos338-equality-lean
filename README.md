@@ -6,7 +6,7 @@ For a basis of ordinary order h, mark x if fewer than h−1 positive offsets r s
 
 This is an explicit condition in terms of midpoint incidences and ordinary representations with multiplicity restrictions only at marked elements. It is not a proof that every basis has equal orders. The manuscript's additional recursive counting representation, density statement, real-line construction and prescribed exceptions are not formalized in this package.
 
-The precise Lean theorem is `Erdos338.erdos_338.variants.eq_order` with the official answer placeholder filled by `ArithmeticAnswer`. The four definitions of ordinary/restricted order and their existence predicates were independently checked by definitional equality against the existing Formal Conjectures checkout at commit 5f2098d5aa4410777edbbc2d49b5b8671eec7835. The imported bridge (included as DeepMindBridge.lean and bridge.log) used those definitions without assuming any original conjecture proof; the bridge audit used only ordinary foundational axioms.
+The precise Lean theorem is `Erdos338.erdos_338.variants.eq_order` with the official answer placeholder filled by `ArithmeticAnswer`. The four definitions of ordinary/restricted order and their existence predicates were independently checked by definitional equality against the existing Formal Conjectures checkout at commit 5f2098d5aa4410777edbbc2d49b5b8671eec7835. The imported bridge (included as DeepMindBridge.lean.txt and bridge.log) used those definitions without assuming any original conjecture proof; the bridge audit used only ordinary foundational axioms.
 
 ## Replay
 
