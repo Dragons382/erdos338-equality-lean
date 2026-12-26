@@ -1,0 +1,2 @@
+warning: manifest out of date: git url of dependency 'leancert' changed; use `lake update leancert` to update it
+/tmp/euclid338-upstream/erdos338-equality-palomar/Challenge.lean:44:8: warning: declaration uses `sorry`

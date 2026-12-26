@@ -1,0 +1,9 @@
+warning: manifest out of date: git url of dependency 'leancert' changed; use `lake update leancert` to update it
+'Erdos338.repair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos338.restricted_iff_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos338.equality_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos338.eq_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos338.flexible_iff_many_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos338.pairCriterion_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos338.exact_equality_answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos338.erdos_338.variants.eq_order' depends on axioms: [propext, Classical.choice, Quot.sound]

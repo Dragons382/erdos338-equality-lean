@@ -1,0 +1,18 @@
+/tmp/euclid338-upstream/Erdos338DeepMind.lean:11:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/tmp/euclid338-upstream/Erdos338DeepMind.lean:13:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+'Euclid338.repair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid338.restricted_iff_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid338.equality_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid338.eq_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid338.flexible_iff_many_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid338.pairCriterion_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid338.exact_equality_answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos338.euclid_hasOrder_defeq' depends on axioms: [propext, Quot.sound]
+'Erdos338.euclid_hasRestrictedOrder_defeq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos338.euclid_basisOrder_defeq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos338.euclid_restrictedOrder_defeq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos338.euclid_eq_order' depends on axioms: [propext, Classical.choice, Quot.sound]
